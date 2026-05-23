@@ -30,7 +30,7 @@
     "reactstrap": "^8.4.1",
     "swr": "^0.1.17",
     "tippy.js": "^5.2.1",
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   },
   "scripts": {
     "start": "react-scripts start",
